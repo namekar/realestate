@@ -6,7 +6,9 @@ interface User {
     $id: string;
     name: string;
     email: string;
-    avatar: string;
+    prefs?: {
+    avatar?: string; 
+  };
 }
 
 interface GlobalContextType {
